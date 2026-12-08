@@ -25,6 +25,7 @@ export const ACPAdapterNames = [
   "fast-agent",
   "gemini",
   "github-copilot-cli",
+  "gitlab-duo",
   "glm-acp-agent",
   "goose",
   "grok-build",
